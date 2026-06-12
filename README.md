@@ -2,7 +2,7 @@
 <h3 align="center">Applied ML / Data Science | Financial ML | LLM Systems</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ishaan-malhotra" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/ishaan-malhotraai" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:malhotraishaan857@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
